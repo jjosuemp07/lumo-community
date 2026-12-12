@@ -1,3 +1,5 @@
+<img width="1024" height="1024" alt="icon" src="https://github.com/user-attachments/assets/fbede75b-61e3-4580-9662-071d4d563036" />
+
 # LUMO User Guide
 
 **Your money, clearer. One step at a time.**
